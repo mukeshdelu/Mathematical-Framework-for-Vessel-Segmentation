@@ -27,6 +27,5 @@ Mathematical-Framework-for-Vessel-Segmentation/
 │ └─ result.png # Result on the test image
 ├─ README.md
 ├─ LICENSE
-└─ CITATION.cff
 ```
   
