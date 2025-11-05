@@ -15,6 +15,7 @@ This approach enhances thin and low-contrast retinal vessels, making it suitable
 ---
 
 ## 📂 Repository Structure
+```
 Mathematical-Framework-for-Vessel-Segmentation/
 ├─ src/
 │ ├─ run_demo.m # Main script (execute this)
@@ -27,3 +28,5 @@ Mathematical-Framework-for-Vessel-Segmentation/
 ├─ README.md
 ├─ LICENSE
 └─ CITATION.cff
+```
+  
