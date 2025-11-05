@@ -1,4 +1,4 @@
-# Fractional Hessian–Based Retinal Vessel Segmentation (MATLAB)
+# A Mathematical Framework for Retinal Vessel Segmentation: Fractional Hessian-Based Curvature Analysis
 
 This repository provides a MATLAB implementation of a retinal blood vessel segmentation method based on **Fractional Hessian filtering** and **Adaptive Principal Curvature (APC)** analysis.  
 This approach enhances thin and low-contrast retinal vessels, making it suitable for assessing diabetic retinopathy and glaucoma.
